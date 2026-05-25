@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: BlueFlower1
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: 21300000, guid: 6351b779cf515b24491a85ae5ddcc9fd, type: 3}
+  - {fileID: 21300000, guid: b8d691dd059a9ab498eb436765594633, type: 3}
+  - {fileID: 21300000, guid: e17422ec01b996f4eb922ed0ab65fe4c, type: 3}
+  - {fileID: 21300000, guid: 752f5d7f826f55a40ae00d2636ac9f0e, type: 3}
+  - {fileID: 21300000, guid: 03d06a65225e9d0499b9b16d65cd6696, type: 3}
+  - {fileID: 21300000, guid: b7de24749f5fce140bf0ba4ac12dd7c8, type: 3}
+  - {fileID: 21300000, guid: 7164c973b69611243905dce31c44f97d, type: 3}
+  - {fileID: 21300000, guid: 62df9b59c976c274ab20191e5e88e7ec, type: 3}
+  - {fileID: 21300000, guid: 0b8530fe81c0c1449972d17b63cbfa6a, type: 3}
+  - {fileID: 21300000, guid: 84e94694f510ad14d9efbffe6d0aa018, type: 3}
+  - {fileID: 21300000, guid: fe48770fb9035cc42b4634b99ba09ede, type: 3}
+  - {fileID: 21300000, guid: e4bc90cca96035842b7bce5055d429d5, type: 3}
+  - {fileID: 21300000, guid: 3a2e24d467dd48c4abcea6ea87788ab1, type: 3}
+  - {fileID: 21300000, guid: ee6e7b2f7eaa5434a83e266a1ae69212, type: 3}
+  - {fileID: 21300000, guid: 1f8f3b3ceef99c946965162dc4230a18, type: 3}
+  - {fileID: 21300000, guid: 967d702de3c89c84cae47f48f6652cb5, type: 3}
+  - {fileID: 21300000, guid: bc973232de0222d48b7545ae86c10098, type: 3}
+  - {fileID: 21300000, guid: 15e4612be4095504e8cf795caef858c5, type: 3}
+  - {fileID: 21300000, guid: b54a025d812e1db469c6c6cf2fed1ea7, type: 3}
+  - {fileID: 21300000, guid: a21edfc3dd204b14f9473f0fa7473cbc, type: 3}
+  - {fileID: 21300000, guid: dc824efdb6f8a184588f06d8334742e5, type: 3}
+  - {fileID: 21300000, guid: 3185c74bb5b67bd4ea6f631cfb9bb12e, type: 3}
+  - {fileID: 21300000, guid: 16a5a09a15c875a4dbfb628218471bbb, type: 3}
+  - {fileID: 21300000, guid: 6d74334b46ea5ed439a38b1480130276, type: 3}
+  - {fileID: 21300000, guid: cade77e51b61b2449905805c1db7e717, type: 3}
+  - {fileID: 21300000, guid: 516fd197a17942d49ad8d014980341f2, type: 3}
+  - {fileID: 21300000, guid: 0b8e7b4d1c714e745b388e67e10acf37, type: 3}
+  - {fileID: 21300000, guid: c63b741c19c985849bf2a8e90023dfd0, type: 3}
+  - {fileID: 21300000, guid: 43454c3ff88ad5d468a95f07e297a20e, type: 3}
+  - {fileID: 21300000, guid: c965165c13b71b84ab469335dc684270, type: 3}
+  - {fileID: 21300000, guid: 7e57be765cf8e8b44beac01f3ec11a51, type: 3}
+  - {fileID: 21300000, guid: f68e8c3e32d449b45a571a38a0751898, type: 3}
+  - {fileID: 21300000, guid: 6f29d48c17e829b459d83084fb5fe70c, type: 3}
+  - {fileID: 21300000, guid: 491e60af18bc3ae489619037e64e86bf, type: 3}
+  - {fileID: 21300000, guid: 23c932fc369724f449c6e574f94d6323, type: 3}
+  - {fileID: 21300000, guid: c87ad6d49d80d5347957d90cb8580bc4, type: 3}
+  - {fileID: 21300000, guid: c5ca6726af2b221438b425b4231256d5, type: 3}
+  - {fileID: 21300000, guid: e4a43e01c9e6bee43b2593b5ccf7c5ff, type: 3}
+  - {fileID: 21300000, guid: 1d7f2ebe28d10a941b681ed40b417202, type: 3}
+  - {fileID: 21300000, guid: c8d4a23b3464b3f4781b8985a4743b00, type: 3}
+  - {fileID: 21300000, guid: d9ba985c8edeccd46ad8663961af4b34, type: 3}
+  - {fileID: 21300000, guid: 406ee6a650019884992474d4ba114853, type: 3}
+  - {fileID: 21300000, guid: e547be0361934e04c82c6cb9a1eeb135, type: 3}
+  - {fileID: 21300000, guid: 9132d86cb3e88fe489732b10b92ea0dd, type: 3}
+  - {fileID: 21300000, guid: 83ff901d6a8e9e14181e05121e7a0823, type: 3}
+  - {fileID: 21300000, guid: 84db04d418a1f1e408da6028733d6aec, type: 3}
+  - {fileID: 21300000, guid: a0edfe23ac452134f934b6629aa5d89e, type: 3}
+  - {fileID: 21300000, guid: deb2377e7fa5a604e82721a598f15231, type: 3}
+  - {fileID: 21300000, guid: e5757519481d15f419676e6777fe4321, type: 3}
+  - {fileID: 21300000, guid: 7ef4b63bda5cbd14691f5ce1c23cfada, type: 3}
+  - {fileID: 21300000, guid: 232f98fc4b747364bad5449a851fbcb9, type: 3}
+  - {fileID: 21300000, guid: b66524921748ef04ab306c617c2c3dff, type: 3}
+  - {fileID: 21300000, guid: b74d3005073ff1a458c656ae8324f270, type: 3}
+  - {fileID: 21300000, guid: 4ae293cb8e651294ba006dccf8615bef, type: 3}
+  - {fileID: 21300000, guid: 4b990aeec2501fe49a14bea6510feb82, type: 3}
+  - {fileID: 21300000, guid: b6168026811107442b3908ce62847977, type: 3}
+  - {fileID: 21300000, guid: 49a33ed2a50bcdd46b6fbabc6ebd94d5, type: 3}
+  - {fileID: 21300000, guid: dab0a61571bedc044af47186ca025ee3, type: 3}
+  - {fileID: 21300000, guid: 71581b2c2186beb4f871f6b81baf77d2, type: 3}
+  - {fileID: 21300000, guid: 18c2ce36a02f73544be46f8764bae148, type: 3}
+  m_MinSpeed: 15
+  m_MaxSpeed: 15
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0
