@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections;
+using Player;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -15,8 +16,8 @@ namespace Enemy
         [SerializeField] private Color hitColor;
         
         [Header("Raycast Settings")]
-        [SerializeField] private float groundCheckDistance = 0.5f;  // длина луча вниз
-        [SerializeField] private float wallCheckDistance = 0.3f;   // длина луча вперёд
+        [SerializeField] private float groundCheckDistance = 0.5f;
+        [SerializeField] private float wallCheckDistance = 0.3f;
         [SerializeField] private LayerMask groundLayer;
         
         [Header("Audio Settings")]
@@ -89,7 +90,7 @@ namespace Enemy
         {
             if (other.gameObject.CompareTag("Player"))
             {
-                SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+                other.gameObject.GetComponent<PlayerMovement>().GetHit();
             }
         }
 

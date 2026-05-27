@@ -5,10 +5,12 @@ namespace Player
     [RequireComponent(typeof(PlayerAnimations))]
     public class PlayerAttack : MonoBehaviour
     {
+        [SerializeField] private int attackSpeed = 1;
         [SerializeField] private PlayerAttackObject attackPrefab;
         
         private PlayerAnimations _anim;
         private PlayerMovement _movement;
+        private float _nextAttackTime = .0f;
         
         private void Start()
         {
@@ -23,12 +25,13 @@ namespace Player
 
         private void InputCheck()
         {
-            if (!Input.GetButtonDown("Fire1")) return;
+            if (!Input.GetButtonDown("Fire1") || Time.time < _nextAttackTime || _movement.GetDashState()) return;
+            _nextAttackTime = Time.time + 1.0f / attackSpeed;
             _anim.CallAttack();
-            Attack();
+            ExecuteAttack();
         }
 
-        private void Attack()
+        private void ExecuteAttack()
         {
             var attack = Instantiate(attackPrefab, transform.position, Quaternion.identity);
             attack.flip = _movement.GetFlipState();
